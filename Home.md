@@ -1,7 +1,7 @@
 Welcome to the TeritamaHamburg wiki!
 
 Documents
- - (graphql)[]
- - (database)[]
- - (frontend)[]
+ - [GraphQL](https://github.com/teritamahamburg/teritamahamburg.github.io/wiki/GraphQL)
+ - [Database](https://github.com/teritamahamburg/teritamahamburg.github.io/wiki/Database)
+ - [Frontend](https://github.com/teritamahamburg/teritamahamburg.github.io/wiki/Frontend)
 
