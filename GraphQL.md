@@ -1,5 +1,3 @@
-# GraphQL
-
 Latest update is [Here](https://github.com/teritamahamburg/backend/blob/develop/schema.graphql)
 ```graphql
 type Query {
